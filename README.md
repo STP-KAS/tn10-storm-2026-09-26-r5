@@ -68,3 +68,12 @@ Our own **index-free** runners. They need no `utxoindex`: each game or program i
 6. The public TN10 explorer indexer has been stalled since 2026-09-25 21:55 ([details](https://github.com/STP-KAS/tn10-storm-2026-09-26-explorer-check)).
 
 Timeline and raw logs: `findings/round5-notes.md`, `logs/ramp-r5.log`, `logs/faucet.jsonl`, `logs/*-last.json`.
+
+---
+
+> **Standard disclaimer.** This GitHub, not the topic above.
+>
+> Intentions are good; thought process is questionable. STP remains delusional. Si vis pacem, para bellum.
+>
+> Intern at https://sixpack.wtf/  
+> X: https://x.com/StppStp · GitHub: https://github.com/STP-KAS
